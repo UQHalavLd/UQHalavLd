@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 232" width="1000" height="232" role="img" aria-label="1has GitHub telemetry and language matrix">
+  <defs>
+    <filter id="tGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.5" result="b" />
+      <feMerge>
+        <feMergeNode in="b" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <linearGradient id="tGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#A855F7" />
+      <stop offset="50%" stop-color="#00FF9C" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .ecg {
+        stroke-dasharray: 520;
+        stroke-dashoffset: 520;
+        animation: ecgFlow 3.4s linear infinite;
+      }
+      @keyframes ecgFlow {
+        0% { stroke-dashoffset: 520; opacity: 0.9; }
+        80% { stroke-dashoffset: 0; opacity: 1; }
+        100% { stroke-dashoffset: 0; opacity: 0.25; }
+      }
+      .bar {
+        transform-box: fill-box;
+        transform-origin: left center;
+        animation: barPulse 3s ease-in-out infinite;
+      }
+      @keyframes barPulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.68; }
+      }
+    </style>
+  </defs>
+
+  <!-- Left panel: SYS TELEMETRY -->
+  <rect x="0" y="0" width="488" height="232" rx="16" fill="#07090D" stroke="#1E2530" stroke-width="1.5" />
+  <rect x="1" y="1" width="486" height="3" rx="2" fill="url(#tGrad)" opacity="0.7" />
+  <text x="24" y="34" class="mono" font-size="13" font-weight="700" fill="#00FF9C" letter-spacing="1.2">&gt;_ SYS::TELEMETRY</text>
+  <text x="464" y="34" text-anchor="end" class="mono" font-size="11" fill="#6B7280">LIVE SNAPSHOT</text>
+
+  <!-- Stat boxes -->
+  <rect x="24" y="54" width="136" height="68" rx="10" fill="#0D1117" stroke="#A855F7" stroke-opacity="0.38" />
+  <text x="38" y="80" class="mono" font-size="28" font-weight="800" fill="#D8B4FE">6</text>
+  <text x="38" y="106" class="mono" font-size="10.5" fill="#9CA3AF" letter-spacing="0.8">PUBLIC REPOS</text>
+
+  <rect x="176" y="54" width="136" height="68" rx="10" fill="#0D1117" stroke="#F59E0B" stroke-opacity="0.38" />
+  <text x="190" y="80" class="mono" font-size="28" font-weight="800" fill="#FDE68A">4</text>
+  <text x="190" y="106" class="mono" font-size="10.5" fill="#9CA3AF" letter-spacing="0.8">TOTAL STARS</text>
+
+  <rect x="328" y="54" width="136" height="68" rx="10" fill="#0D1117" stroke="#38BDF8" stroke-opacity="0.38" />
+  <text x="342" y="80" class="mono" font-size="28" font-weight="800" fill="#BAE6FD">2022</text>
+  <text x="342" y="106" class="mono" font-size="10.5" fill="#9CA3AF" letter-spacing="0.8">ACTIVE SINCE</text>
+
+  <!-- Animated pulse waveform -->
+  <rect x="24" y="138" width="440" height="70" rx="10" fill="#0B0F14" stroke="#1F2937" />
+  <text x="38" y="158" class="mono" font-size="10.5" fill="#6B7280">FOCUS: SEC_OPS · ZERO_TRACE · AI_VIDEO · AUTOMATION</text>
+  <path d="M 38 186 L 130 186 L 146 172 L 158 198 L 172 166 L 186 192 L 200 186 L 280 186 L 296 176 L 308 196 L 320 170 L 334 186 L 450 186" fill="none" stroke="#1F2937" stroke-width="2" />
+  <path class="ecg" d="M 38 186 L 130 186 L 146 172 L 158 198 L 172 166 L 186 192 L 200 186 L 280 186 L 296 176 L 308 196 L 320 170 L 334 186 L 450 186" fill="none" stroke="#00FF9C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" filter="url(#tGlow)" />
+
+  <!-- Right panel: LANGUAGE MATRIX -->
+  <rect x="512" y="0" width="488" height="232" rx="16" fill="#07090D" stroke="#1E2530" stroke-width="1.5" />
+  <rect x="513" y="1" width="486" height="3" rx="2" fill="url(#tGrad)" opacity="0.7" />
+  <text x="536" y="34" class="mono" font-size="13" font-weight="700" fill="#A855F7" letter-spacing="1.2">&gt;_ LANGUAGE_MATRIX</text>
+  <text x="976" y="34" text-anchor="end" class="mono" font-size="11" fill="#6B7280">CORE STACK</text>
+
+  <text x="536" y="83" class="mono" font-size="12.5" font-weight="600" fill="#E5E7EB">Python</text>  <text x="954" y="83" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#00FF9C">42%</text>  <rect x="692" y="73" width="218" height="10" rx="5" fill="#161B22" />  <rect class="bar" x="692" y="73" width="218" height="10" rx="5" fill="#00FF9C" filter="url(#tGlow)" style="animation-delay:0.00s" />
+  <text x="536" y="112" class="mono" font-size="12.5" font-weight="600" fill="#E5E7EB">JavaScript / TS</text>  <text x="954" y="112" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#38BDF8">28%</text>  <rect x="692" y="102" width="218" height="10" rx="5" fill="#161B22" />  <rect class="bar" x="692" y="102" width="88" height="10" rx="5" fill="#38BDF8" filter="url(#tGlow)" style="animation-delay:0.16s" />
+  <text x="536" y="141" class="mono" font-size="12.5" font-weight="600" fill="#E5E7EB">Remotion / React</text>  <text x="954" y="141" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#A855F7">16%</text>  <rect x="692" y="131" width="218" height="10" rx="5" fill="#161B22" />  <rect class="bar" x="692" y="131" width="50" height="10" rx="5" fill="#A855F7" filter="url(#tGlow)" style="animation-delay:0.32s" />
+  <text x="536" y="170" class="mono" font-size="12.5" font-weight="600" fill="#E5E7EB">Docker / Linux</text>  <text x="954" y="170" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#F59E0B">9%</text>  <rect x="692" y="160" width="218" height="10" rx="5" fill="#161B22" />  <rect class="bar" x="692" y="160" width="28" height="10" rx="5" fill="#F59E0B" filter="url(#tGlow)" style="animation-delay:0.48s" />
+  <text x="536" y="199" class="mono" font-size="12.5" font-weight="600" fill="#E5E7EB">Java / Fabric</text>  <text x="954" y="199" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#F43F5E">5%</text>  <rect x="692" y="189" width="218" height="10" rx="5" fill="#161B22" />  <rect class="bar" x="692" y="189" width="15" height="10" rx="5" fill="#F43F5E" filter="url(#tGlow)" style="animation-delay:0.64s" />
+</svg>
